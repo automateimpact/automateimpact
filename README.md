@@ -22,18 +22,6 @@ Nonprofits, foundations, and government organizations that are drowning in manua
 
 ---
 
-### Our Stack
-
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Convex](https://img.shields.io/badge/Convex-FF6F00?logo=data:image/svg+xml;base64,&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?logo=openai&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-
----
-
 ### Featured Projects
 
 | Project | Description |
